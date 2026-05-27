@@ -1,0 +1,20 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
+CLAUDE_API_KEY = os.getenv("CLAUDE_API_KEY")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+ADMIN_USERNAME = os.getenv("ADMIN_USERNAME", "admin")
+
+FREE_DAILY_LIMIT = 3
+FREE_MAX_PAGES = 5
+FREE_MAX_SLIDES = 0
+
+PREMIUM_PRICE = "29,900 so'm"
+PREMIUM_MAX_PAGES = 20
+PREMIUM_MAX_SLIDES = 15
+
+CLAUDE_MODEL = "claude-sonnet-4-20250514"
+CLAUDE_TIMEOUT = 30
